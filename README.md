@@ -10,6 +10,9 @@ I read the file with pandas and cleaned it. I removed duplicates and filled the 
 
 Each title can also have many genres, so I made a separate table where every genre gets its own row. Then I saved everything in a SQLite database and used SQL to answer some questions about type, year, country and genre.
 
+## Dashboard
+I made an interactive dashboard in Tableau Public: https://public.tableau.com/views/NetflixContentTrends_17971717822180/NetflixContentTrends?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
 ## What I found
 - Out of 8,807 titles, 6,131 are movies (about 70%) and 2,676 are TV shows (about 30%).
 - Not many titles were added before 2015. The most were added in 2019 (2,016 titles), then 2020 (1,879). The number for 2021 looks lower (1,498), but I think the data stops in the middle of that year.
